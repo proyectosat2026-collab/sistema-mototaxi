@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel de Control - MotoTaxi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Sistema MotoTaxi App</h1>
+    </header>
+
+    <main class="container">
+        <section id="registro-section" class="card">
+            <h2>Registro de Chofer</h2>
+            <form id="form-registro">
+                <input type="text" id="reg-nombre" placeholder="Nombre Completo" required>
+                <input type="text" id="reg-cedula" placeholder="Cédula de Identidad" required>
+                <input type="text" id="reg-placa" placeholder="Placa de la Moto" required>
+                <button type="submit" class="btn-primary">Registrar Chofer</button>
+            </form>
+        </section>
+
+        <section id="ruta-section" class="card">
+            <h2>Gestión de Ruta Actual</h2>
+            <div class="info-ruta">
+                <p><strong>Ruta asignada:</strong> <span id="ruta-id">#0000</span></p>
+                <p><strong>Destino:</strong> <span id="ruta-destino">Por asignar...</span></p>
+            </div>
+            <div class="acciones">
+                <button id="btn-confirmar" class="btn-success">Confirmar Ruta</button>
+                <button id="btn-cancelar" class="btn-danger">Cancelar Ruta</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>

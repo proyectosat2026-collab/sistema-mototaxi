@@ -1,0 +1,9 @@
+#:schema node_modules/wrangler/config-schema.json
+name = "sistema-mototaxi"
+main = "src/index.js"
+compatibility_date = "2026-05-22"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "mototaxi-db"
+database_id = "775a88cc-601e-45af-bce1-2064a91b2a50"
